@@ -47,6 +47,27 @@ Starting at step 2, for easier reviewing and testing, the grid view will be enab
 
 After step 9, the grid view will be considered stable and reliable enough to allow users to enable it using the menu (Menu > UI settings > Gamelist view style).
 
+- **What are the grid view specific controls ?**
+
+The user will navigate in the grid using left/right/up/down arrows.
+
+If we hit the farest right column and the user press the right button, we go to the first game of the next line, or the first game of the first line if that was the last game of the last line. This is the opposite when we hit farest left column and press left.
+
+If we hit the last row and press down, we go to the last game of the last row (and stick to it, you can't go to the first row using the "down" button). Same for the first row and press up, we go to the first game.
+
+This second rule look strange to me. For example if we select the 2nd game of the last row and press down, we should have now selected the 2nd game (we stay in 2nd column) from the first row, but instead we select the last game of the last row (we stayed in last row but changed column using the "down" button, which I find strange). So this may change in the future.
+
+- **What define the number of elements per line ?**
+
+Right now the grid analyze all the elements inside it to find the biggest image and calculate how much time the biggest image can fit in a row. It also upscale (without breaking aspect ratio) other images to this size.
+
+This will change after step 3 and 6, the theme will define the grid size, the images size and the margins. The grid view will then calculate how much images can fit using this 3 values, using the following formulas (the first one is easier to read, the second one is the one actually used in the code) : 
+
+```
+GRID_SIZE = COLUMNS * TILE_SIZE + (COLUMNS - 1) * MARGIN 
+<=> COLUMNS = (GRID_SIZE + MARGIN) / (TILE_SIZE + MARGIN) 
+```
+
 # Theming syntax
 I didn't have any RetroPie's main contributors feedback on this so this is subject to change. I just posted my 2 theming syntax propositions for now. If you want to discuss this please go in the related theming syntax discussion (link is a the bottom of this post in the "Ressources" part).
 
