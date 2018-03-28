@@ -21,16 +21,17 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
 | 3. | Waiting review | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
 | 3.1. | Waiting review | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
-| 4. | Waiting previous PR | Add metadata labels and values (sames as in the detailed view)
-| 5. | | Add a new metadata label and value for the grid view : game title
-| 6. | | Add base theming syntax
-| 7. | | Add new default icon for games without cover
-| 8. | | Add new default icon for folders
+| 4. | Waiting for previous PR | Add the metadata from the detailed game list view to the grid view
+| 4.1 | Waiting for previous PR | Add a new metadata label and value for the grid view : game title
+| 5. | In development | Add base theming syntax
+| 6. | | Add new default icon for games without cover
+| 7. | | Add new default icon for folders
+| 8. | | Add dynamic image loader
 | 9. | | Enable the grid view for users
 | 10. | | Add game title under game cover
-| 11. | | Add dynamic image loader
-| 12. | | Add more animations
-| 13. | | Add navigation sounds
+| 11. | | Add more animations
+| 12. | | Add navigation sounds
+| 13. | | Slide on selected game when "TransitionStyle" is set to "Slide"
 
 The new theming syntax will be used (see below in "Theming syntax" section) starting at step 6. After step 6, the grid theming syntax will be extended when new features are shipped (idk how to say that exactly, for example the step 12 "Add more animations" will bring new possibilities for themes to customize the grid view so the theme syntax will be extended at the same moment).
 
