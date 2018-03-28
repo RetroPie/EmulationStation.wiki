@@ -17,11 +17,10 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | / | Status | Description |
 |------|--------|--------|
 | 1. | Waiting review | Allow swapping between systems using left shoulder and right shoulder
-| 1.1. | Waiting review | Add a new "Left/Right shoulder" icon for the help system
-| 1.2. | Waiting previous PR | Update the others fields of the system help of the grid view (add "select" for options and "x" for random)
-| 2. | Waiting review | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
-| 3. | In development | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
-| 3.1. | | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
+| 1.1. | Waiting review | Update the help prompt of the grid : Add a new "Left/Right shoulder" icon for the help system. Update the outdated help prompt to match the one of the Basic game list view (add "select" for options and "x" for random, ...)
+| 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
+| 3. | Waiting review | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
+| 3.1. | Waiting review | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
 | 4. | Waiting previous PR | Add metadata labels and values (sames as in the detailed view)
 | 5. | | Add a new metadata label and value for the grid view : game title
 | 6. | | Add base theming syntax
