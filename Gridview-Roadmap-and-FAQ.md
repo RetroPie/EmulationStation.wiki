@@ -21,19 +21,19 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
 | 3. | Waiting review | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
 | 3.1. | Waiting review | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
+| 3.2. | In development | Add base theming syntax
 | 4. | Waiting for previous PR | Add the metadata from the detailed game list view to the grid view
 | 4.1 | Waiting for previous PR | Add a new metadata label and value for the grid view : game title
-| 5. | In development | Add base theming syntax
-| 6. | | Add new default icon for games without cover
-| 7. | | Add new default icon for folders
-| 8. | | Add dynamic image loader
-| 9. | | Enable the grid view for users
-| 10. | | Add game title under game cover
-| 11. | | Add more animations
-| 12. | | Add navigation sounds
-| 13. | | Slide on selected game when "TransitionStyle" is set to "Slide"
+| 5. | | Add new default icon for games without cover
+| 6. | | Add new default icon for folders
+| 7. | | Add dynamic image loader
+| 8. | | Enable the grid view for users
+| 9. | | Add game title under game cover
+| 10. | | Add more animations
+| 11. | | Add navigation sounds
+| 12. | | Slide on selected game when "TransitionStyle" is set to "Slide"
 
-The new theming syntax will be used (see below in "Theming syntax" section) starting at step 6. After step 6, the grid theming syntax will be extended when new features are shipped (idk how to say that exactly, for example the step 12 "Add more animations" will bring new possibilities for themes to customize the grid view so the theme syntax will be extended at the same moment).
+The new theming syntax will be used (see below in "Theming syntax" section) starting at step 3.2. After step 3.2, the grid theming syntax will be extended when new features are shipped (idk how to say that exactly, for example the step 12 "Add more animations" will bring new possibilities for themes to customize the grid view so the theme syntax will be extended at the same moment).
 
 I will refer to this post when shipping my different pull requests. I tried to plan ahead as much as possible but I may have missed a few small features or fix so I will add sub-numbers to the list for them (like 1.1.)
 
@@ -45,7 +45,7 @@ Starting at step 2, for easier reviewing and testing, the grid view will be enab
 
 `sed 's!<string name=\"GamelistViewStyle\" value=\"[a-zA-Z]*\" />!<string name=\"GamelistViewStyle\" value=\"grid\" />!' ~/.emulationstation/es_settings.cfg -i`
 
-After step 9, the grid view will be considered stable and reliable enough to allow users to enable it using the menu (Menu > UI settings > Gamelist view style).
+After step 8, the grid view will be considered stable and reliable enough to allow users to enable it using the menu (Menu > UI settings > Gamelist view style).
 
 - **What are the grid view specific controls ?**
 
