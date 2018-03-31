@@ -19,11 +19,11 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 1. | Waiting review | Allow swapping between systems using left shoulder and right shoulder
 | 1.1. | Waiting review | Update the help prompt of the grid : Add a new "Left/Right shoulder" icon for the help system. Update the outdated help prompt to match the one of the Basic game list view (add "select" for options and "x" for random, ...)
 | 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
-| 3. | Waiting review | Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
-| 3.1. | Waiting review | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
-| 3.2. | In development | Add base theming syntax
+| 3. | Done| Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
+| 3.1. | Done | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
+| 3.2. | In review | Add base theming syntax
 | 4. | Waiting for previous PR | Add the metadata from the detailed game list view to the grid view
-| 4.1 | Waiting for previous PR | Add a new metadata label and value for the grid view : game title
+| 4.1 | In development | Add a new metadata label and value for the grid view : game title
 | 5. | | Add new default icon for games without cover
 | 6. | | Add new default icon for folders
 | 7. | | Add dynamic image loader
@@ -83,31 +83,39 @@ Condensed syntax, similar to the one used by the text list :
 		<lineSpacing>
 	</text>
 
-	<imagegrid name="md_grid">
+	<imagegrid name="gamegrid">
 		<!-- Grid general configuration -->
 		<size>
 		<padding>
+		
+		<!-- Grid tile configuration -->
 		<tileMaxSize>
-		<!-- Grid animations configuration -->
-		<tileTextColor>
+		<tileColor>
+
+		<tileTextColor>		
 		<tileTextBackgroundColor>
 		<tileTextAlignement>
 		<tileTextForceUppercase>
 		<tileTextLineSpacing>
-		<tileColor>
-		<tileColorSelected>
-		<tileSizeSelected>
 		<tileTextColor>
-		<tileTextColorSelected>
 		<tileTextRow>
-		<tileTextRowSelected>
+
 		<tileBackgroundPath>
 		<tileBackgroundColor>
 		<tileBackgroundColorCenter>
 		<tileBackgroundColorEdge>
 		<tileBackgroundPadding>
-		<tileBackgroundColorSelected>
-		<tileBackgroundSizeSelected>
+
+		<!-- Grid selected tile configuration -->
+		<selectedTileMaxSize>
+		<selectedTileColor>
+
+		<selectedTileTextColor>
+		<selectedTileTextRow>
+
+		<selectedTileBackgroundColor>
+		<selectedTileBackgroundSize>
+
 		<!-- Grid images configuration -->
 		<missingImagePath>
 		<folderImagePath>
@@ -129,7 +137,7 @@ Middle ground approach, halfway between current theming syntax and the condensed
 	</text>
 
 	<!-- Grid configuration -->
-	<imagegrid name="md_grid">
+	<imagegrid name="gamegrid">
 		<size>
 		<padding>
 		<tileMaxSize>
