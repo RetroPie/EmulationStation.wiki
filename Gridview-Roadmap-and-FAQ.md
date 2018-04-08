@@ -21,8 +21,8 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
 | 3. | Done| Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
 | 3.1. | Done | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
-| 3.2. | In review | Add base theming syntax
-| 4. | In review | Add the metadata from the detailed game list view to the grid view
+| 3.2. | Delayed | Add base theming syntax
+| 4. | Done| Add the metadata from the detailed game list view to the grid view
 | 4.1 | In development | Add a new metadata label and value for the grid view : game title
 | 5. | | Add new default icon for games without cover
 | 6. | | Add new default icon for folders
@@ -69,9 +69,7 @@ GRID_SIZE = COLUMNS * TILE_SIZE + (COLUMNS - 1) * MARGIN
 ```
 
 # Theming syntax
-I didn't have any RetroPie's main contributors feedback on this so this is subject to change. I just posted my 2 theming syntax propositions for now. If you want to discuss this please go in the related theming syntax discussion (link is a the bottom of this post in the "Ressources" part).
-
-Condensed syntax, similar to the one used by the text list : 
+Not that if you want to discuss the theming syntax you can find the link to the dicussion at the bottom of this post in the "Ressources" part.
 
 ```xml
 <view name="grid">
@@ -84,100 +82,31 @@ Condensed syntax, similar to the one used by the text list :
 	</text>
 
 	<imagegrid name="gamegrid">
-		<!-- Grid general configuration -->
+		<pos>
 		<size>
-		<padding>
-		
-		<!-- Grid tile configuration -->
-		<tileMaxSize>
-		<tileColor>
-
-		<tileTextColor>		
-		<tileTextBackgroundColor>
-		<tileTextAlignement>
-		<tileTextForceUppercase>
-		<tileTextLineSpacing>
-		<tileTextColor>
-		<tileTextRow>
-
-		<tileBackgroundPath>
-		<tileBackgroundColor>
-		<tileBackgroundColorCenter>
-		<tileBackgroundColorEdge>
-		<tileBackgroundPadding>
-
-		<!-- Grid selected tile configuration -->
-		<selectedTileMaxSize>
-		<selectedTileColor>
-
-		<selectedTileTextColor>
-		<selectedTileTextRow>
-
-		<selectedTileBackgroundColor>
-		<selectedTileBackgroundSize>
-
-		<!-- Grid images configuration -->
-		<missingImagePath>
-		<folderImagePath>
-	</imagegrid>
-</view>
-```
-
-Middle ground approach, halfway between current theming syntax and the condensed one from the text list :
-
-```xml
-<view name="grid">
-	<!-- Game title configuration (the one displayed at the top of the screen) -->
-	<text name="md_title">
-		<color>
-		<backgroundColor>
-		<alignement>
-		<forceUppercase>
-		<lineSpacing>
-	</text>
-
-	<!-- Grid configuration -->
-	<imagegrid name="gamegrid">
-		<size>
-		<padding>
-		<tileMaxSize>
+		<margin>
+		<defaultImage>
+		<folderImage>
 	</imagegrid>
 
-	<!-- Grid unselected tiles configuration -->
-	<image name="md_grid_tile">
-		<color>
-		<size>
+	<gridtile name="default">
+		<maxSize>
+		<padding>
+		<imageColor>
 		<backgroundPath>
 		<backgroundColor>
 		<backgroundColorCenter>
 		<backgroundColorEdge>
-		<backgroundPadding>
-		<textColor>
-		<textRowSize>
-		<textAlignement>
-		<textForceUppercase>
-		<textLineSpacing>
 	</image>
 
-	<!-- Grid selected tile changes configuration
-	(override md_grid_tile parameters when selected) -->
-	<image name="md_grid_tile_selected">
-		<color>
-		<size>
+	<gridtile name="selected">
+		<maxSize>
+		<padding>
+		<imageColor>
+		<backgroundPath>
 		<backgroundColor>
-		<backgroundSize>
-		<textColor>
-		<textRowSize>
-	</image>
-
-	<!-- Image used for games wihout cover -->
-	<image name="missing_boxart">
-		<path>
-	</image>
-
-	<!-- Image used for folders -->
-	<image name="folder">
-		<path>
+		<backgroundColorCenter>
+		<backgroundColorEdge>
 	</image>
 </view>
 ```
