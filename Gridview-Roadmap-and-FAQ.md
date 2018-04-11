@@ -112,10 +112,8 @@ Not that if you want to discuss the theming syntax you can find the link to the 
 ```
 
 # Ressources
-**Grid view original pull request**
 
-https://github.com/RetroPie/EmulationStation/pull/203
-
-**Grid view theming syntax discussion**
-
-https://github.com/RetroPie/EmulationStation/issues/206
+- [Grid tile background size discussion](https://retropie.org.uk/forum/topic/17257/grid-tile-background-size)
+- [Grid tile content discussion](https://retropie.org.uk/forum/topic/17191/grid-tile-content-image-text-or-more)
+- [Original pull request](https://github.com/RetroPie/EmulationStation/pull/203)
+- [Theming syntax discussion](https://github.com/RetroPie/EmulationStation/issues/206)
