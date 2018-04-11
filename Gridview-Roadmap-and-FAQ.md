@@ -67,6 +67,7 @@ GRID_SIZE = COLUMNS * TILE_SIZE + (COLUMNS - 1) * MARGIN
 <=> COLUMNS = (GRID_SIZE + MARGIN) / (TILE_SIZE + MARGIN) 
 ```
 
+Visual representation of the grid and tile size
 ![Grid size visual representation](https://retropie.org.uk/forum/assets/uploads/files/1523369090917-grid-size-visual-representation-resized.png)
 
 # Theming syntax
