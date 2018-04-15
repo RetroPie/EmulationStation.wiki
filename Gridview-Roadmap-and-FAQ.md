@@ -19,7 +19,7 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 2. | Done | Enable the grid view for developers (see "How to enable the grid view ?" in the FAQ below for more informations)
 | 3. | Done| Rewrite the grid view display code written by Aloshi (using a "tileMaxSize" parameter from theme, as suggested by @jrassa on https://github.com/RetroPie/EmulationStation/issues/206#issuecomment-326809971)
 | 3.1. | Done | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
-| 3.2. | Delayed | Add base theming syntax
+| 3.2. | Done | Add base theming syntax
 | 4. | Done| Add the metadata from the detailed game list view to the grid view
 | 4.1 | In development | Add a new metadata label and value for the grid view : game title
 | 5. | | Add new default icon for games without cover
