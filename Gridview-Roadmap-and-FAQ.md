@@ -71,6 +71,7 @@ Visual representation of the grid and tile size
 ![Grid size visual representation](https://retropie.org.uk/forum/assets/uploads/files/1523369090917-grid-size-visual-representation-resized.png)
 
 # Theming syntax
+**This is just an example of what the theming syntax could look when complete. This may change slightly in final version. Refer to the [THEMES.md](https://github.com/RetroPie/EmulationStation/blob/master/THEMES.md) documentation if you wish to create a theme which support the grid view.**
 ```xml
 <view name="grid">
 	<text name="md_title">
