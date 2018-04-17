@@ -28,17 +28,23 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 8. | | Enable the grid view for users
 
 ## Unordered extra features
-This is just an unordered list of ideas that may or may not come later, which aren't planned or are still in discussion.
+This is just a list of ideas that may or may not come later (after the grid V1 release), which aren't planned or are still in discussion.
 
-| Status | Description |
-|--------|--------|
-| | Navigation sounds
-| | Slide on selected game when "TransitionStyle" is set to "Slide"
-| | Text in the grid tile / Modular grid tile
-| | Refactoring navigation sounds handling for all views and elements
-| | Sliding tiles when scrolling in the grid
-| | Video support / Marquee / ...
-| | Videos in the grid
+**Sounds**
+- Navigation sounds for the grid
+- Refactoring navigation sounds handling for all views and elements 
+
+**Animations**
+- Slide on selected game when "TransitionStyle" is set to "Slide"
+- Sliding tiles when scrolling in the grid
+
+**Metadata**
+- Video support / Marquee / ...
+
+**Grid tile content**
+- Videos in the grid
+- Text in the grid tile / Modular grid tile
+- Allow themes to switch from max size to min size for images in the grid
 
 # How to enable the grid view
 
