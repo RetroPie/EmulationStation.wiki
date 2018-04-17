@@ -37,6 +37,7 @@ This is just a list of ideas that may or may not come later (after the grid V1 r
 **Animations**
 - Slide on selected game when "TransitionStyle" is set to "Slide"
 - Sliding tiles when scrolling in the grid
+- Animate selected/unselected tile changes
 
 **Metadata**
 - Video support / Marquee / ...
