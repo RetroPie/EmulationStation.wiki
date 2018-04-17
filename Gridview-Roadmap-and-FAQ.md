@@ -25,14 +25,14 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 5. | Done | Add new default icon for games without cover
 | 6. | Done | Add new default icon for folders
 | 7. | In development | Add dynamic image loader
-| 8. | | Navigation sounds
-| 9. | | Enable the grid view for users
+| 8. | | Enable the grid view for users
 
 ## Unordered extra features
 This is just an unordered list of ideas that may or may not come later, which aren't planned or are still in discussion.
 
 | Status | Description |
 |--------|--------|
+| | Navigation sounds
 | | Slide on selected game when "TransitionStyle" is set to "Slide"
 | | Text in the grid tile / Modular grid tile
 | | Refactoring navigation sounds handling for all views and elements
@@ -46,7 +46,7 @@ Starting at step 2, for easier reviewing and testing, the grid view will be enab
 
 `sed 's!<string name=\"GamelistViewStyle\" value=\"[a-zA-Z]*\" />!<string name=\"GamelistViewStyle\" value=\"grid\" />!' ~/.emulationstation/es_settings.cfg -i`
 
-After step 9, the grid view will be considered stable and reliable enough to allow users to enable it using the menu (Menu > UI settings > Gamelist view style).
+After step 8, the grid view will be considered stable and reliable enough to allow users to enable it using the menu (Menu > UI settings > Gamelist view style).
 
 # Controls
 
