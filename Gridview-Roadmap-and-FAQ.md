@@ -21,10 +21,10 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 3.1. | Done | Rewrite selected tile growth code (currently it just "eat" the margin around, if we want it bigger I need to write some code so the selected tile is drawn on top of other tiles).
 | 3.2. | Done | Add base theming syntax
 | 4. | Done| Add the metadata from the detailed game list view to the grid view
-| 4.1 | In development | Add a new metadata label and value for the grid view : game title
-| 5. | | Add new default icon for games without cover
-| 6. | | Add new default icon for folders
-| 7. | | Add dynamic image loader
+| 4.1 | Done | Add a new metadata label and value for the grid view : game title
+| 5. | Done | Add new default icon for games without cover
+| 6. | Done | Add new default icon for folders
+| 7. | In development | Add dynamic image loader
 | 8. | | Navigation sounds
 | 9. | | Enable the grid view for users
 
