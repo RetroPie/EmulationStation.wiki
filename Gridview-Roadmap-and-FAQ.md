@@ -47,6 +47,9 @@ This is just a list of ideas that may or may not come later (after the grid V1 r
 - Text in the grid tile / Modular grid tile
 - Allow themes to switch from max size to min size for images in the grid
 
+**Miscellaneous**
+- Grid view for system list
+
 # How to enable the grid view
 
 Starting at step 2, for easier reviewing and testing, the grid view will be enabled for developers by changing the value of **GamelistViewStyle** to **grid** in **es_settings.cfg**, using the command below for example : 
