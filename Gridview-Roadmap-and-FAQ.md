@@ -52,6 +52,8 @@ This is just a list of ideas that may or may not come later (after the grid V1 r
 
 # How to enable the grid view
 
+**The grid view is only available on the "master" branch of RetroPie/EmulationStation, not on the "stable" branch. This mean if you want to use it on your Pi you have to install emulationstation-dev package. Be careful that this version is less battle-tested than the stable version as it include latest developements, so more bugs/crashs/unintended behaviors may happen.**
+
 Starting at step 2, for easier reviewing and testing, the grid view will be enabled for developers by changing the value of **GamelistViewStyle** to **grid** in **es_settings.cfg**, using the command below for example : 
 
 `sed 's!<string name=\"GamelistViewStyle\" value=\"[a-zA-Z]*\" />!<string name=\"GamelistViewStyle\" value=\"grid\" />!' ~/.emulationstation/es_settings.cfg -i`
