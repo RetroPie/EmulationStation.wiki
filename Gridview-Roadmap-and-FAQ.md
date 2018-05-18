@@ -87,39 +87,38 @@ Visual representation of the grid and tile size
 ```xml
 <view name="grid">
 	<text name="md_title">
-		<color>
-		<backgroundColor>
-		<alignement>
-		<forceUppercase>
-		<lineSpacing>
+		<!-- All the standard text settings -->
 	</text>
 
 	<imagegrid name="gamegrid">
 		<pos>
 		<size>
 		<margin>
-		<defaultImage>
+		<gameImage>
 		<folderImage>
+		<scrollDirection>
 	</imagegrid>
 
 	<gridtile name="default">
-		<maxSize>
+		<size>
 		<padding>
 		<imageColor>
-		<backgroundPath>
+		<backgroundImage>
+		<backgroundCornerSize>
 		<backgroundColor>
-		<backgroundColorCenter>
-		<backgroundColorEdge>
+		<backgroundCenterColor>
+		<backgroundEdgeColor>
 	</image>
 
 	<gridtile name="selected">
-		<maxSize>
+		<size>
 		<padding>
 		<imageColor>
-		<backgroundPath>
+		<backgroundImage>
+		<backgroundCornerSize>
 		<backgroundColor>
-		<backgroundColorCenter>
-		<backgroundColorEdge>
+		<backgroundCenterColor>
+		<backgroundEdgeColor>
 	</image>
 </view>
 ```
