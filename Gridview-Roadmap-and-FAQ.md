@@ -24,8 +24,8 @@ The grid view is an huge feature for EmulationStation and many points are sugges
 | 4.1 | Done | Add a new metadata label and value for the grid view : game title
 | 5. | Done | Add new default icon for games without cover
 | 6. | Done | Add new default icon for folders
-| 7. | In development | Add dynamic image loader
-| 8. | | Enable the grid view for users
+| 7. | Done | Add dynamic image loader
+| 8. | Done | Enable the grid view for users
 
 ## Unordered extra features
 This is just a list of ideas that may or may not come later (after the grid V1 release), which aren't planned or are still in discussion.
