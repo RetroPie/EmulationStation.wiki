@@ -48,6 +48,7 @@ This is just a list of ideas that may or may not come later (after the grid V1 r
 - Allow themes to switch from max size to min size for images in the grid
 
 **Miscellaneous**
+- Current position indicator (either a graphical scroll bar or just display the position number)
 - Grid view for system list
 
 # How to enable the grid view
